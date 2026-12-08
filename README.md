@@ -15,7 +15,7 @@ What it does:
 - **Map:** every segment drawn on the City of Norman street network, colored by V/C, traffic, collisions or lanes.
 - **Editor:** correct a segment's lanes, traffic, capacity or collisions and every rank in that ward recalculates.
 
-To run it locally, download `index.html` and open it in Chrome or Edge.
+To run it on your own computer, download `index.html` and open it in Chrome or Edge.
 
 ## Method
 
