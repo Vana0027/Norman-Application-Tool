@@ -2,7 +2,7 @@
 
 OU MIS Case Competition: a web app that ranks road segments in each of Norman, Oklahoma's eight city council wards by congestion (volume-to-capacity ratio) and safety (collisions), then combines the two into one priority rank.
 
-**Live app:** [ADD YOUR NETLIFY LINK HERE]
+**Live app:** https://visionary-croquembouche-ed0d2e.netlify.app
 
 ## Source code
 
