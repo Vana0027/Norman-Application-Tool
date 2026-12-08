@@ -12,9 +12,6 @@ OU MIS Case Competition: ranking road segments in each of Norman, Oklahoma's eig
 | `notebooks/` | `Ward8_Case_Competition.ipynb` | Ward 8 analysis: V/C ratios, collision totals and rankings for the team's 29 verified segments. |
 | `notebooks/` | `Data_Cleaning.ipynb` | Cleans the raw ACOG traffic counts and the Norman collision workbook. |
 | `notebooks/` | `Norman_All_Wards_Build.ipynb` | Builds 1–2 mile segments for Wards 1–7 from City of Norman GIS street centerlines and ranks all eight wards. |
-| `results/` | `Norman_All_Wards_VC_Results.xlsx` | Final V/C, collision and priority rankings for all eight wards. |
-| `docs/` | `Norman_Roadway_Application_Guide.pdf` | How-to guide for the app. |
-| `docs/` | `Norman_Source_Code.docx` | All notebook code, cell by cell. |
 
 ## Results at a glance
 
